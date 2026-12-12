@@ -1,0 +1,29 @@
+name: Conversion gap
+description: oramigrate converted something wrong, or didn't convert something it could
+labels: ["conversion-gap"]
+body:
+  - type: textarea
+    id: oracle
+    attributes:
+      label: Oracle SQL
+      description: As short as possible. Remove anything confidential.
+      render: sql
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What oramigrate produced
+      render: sql
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: PostgreSQL you expected
+      render: sql
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      placeholder: oramigrate 0.1.0, Oracle 19c, PostgreSQL 16

@@ -1,0 +1,20 @@
+name: Bug report
+description: A crash, wrong exit code, or problem with analyze/validate
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Command and input to reproduce
+      render: shell
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      placeholder: oramigrate 0.1.0, Python 3.12, OS
